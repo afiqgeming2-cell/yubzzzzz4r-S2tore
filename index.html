@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yubzzzzz4r Store - Tempat Top Up Terpercaya dan Aman</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f172a;color:white;margin:0}
+header{background:#22c55e;padding:25px;text-align:center}
+.container{max-width:900px;margin:auto;padding:20px}
+.card{background:#1e293b;padding:15px;margin-bottom:15px;border-radius:10px}
+input,select,button{width:100%;padding:12px;margin-top:10px;border-radius:8px;border:none}
+button{background:#22c55e;color:white}
+footer{text-align:center;padding:20px;background:#111827}
+.wa{display:block;text-align:center;background:#25D366;color:white;padding:15px;text-decoration:none;border-radius:8px;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>YUBZZZZZ4R STORE</h1>
+<p>Tempat Top Up Terpercaya dan Aman</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>Game Tersedia</h2>
+<p>Free Fire • Mobile Legends • PUBG Mobile • Honor of Kings • Roblox</p>
+</div>
+
+<div class="card">
+<h2>Daftar Harga</h2>
+<p>10 DM = Rp5.000</p>
+<p>20 DM = Rp10.000</p>
+<p>50 DM = Rp15.000</p>
+<p>100 DM = Rp20.000</p>
+</div>
+
+<div class="card">
+<h2>Form Pemesanan</h2>
+<input id="idgame" placeholder="Masukkan ID Game">
+<select id="game">
+<option>Free Fire</option>
+<option>Mobile Legends</option>
+<option>PUBG Mobile</option>
+<option>Honor of Kings</option>
+<option>Roblox</option>
+</select>
+<button onclick="pesan()">Pesan Sekarang</button>
+<a class="wa" href="https://wa.me/6282343669708">Chat WhatsApp Admin</a>
+</div>
+</div>
+
+<footer>
+<p>Instagram: @b4r.boyss</p>
+<p>WhatsApp: 082343669708</p>
+</footer>
+
+<script>
+function pesan(){
+let id=document.getElementById('idgame').value;
+if(!id){alert('Masukkan ID Game');return;}
+window.open('https://wa.me/6282343669708?text=Halo Admin, saya ingin top up. ID: '+id);
+}
+</script>
+</body>
+</html>
